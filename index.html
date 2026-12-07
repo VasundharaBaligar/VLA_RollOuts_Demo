@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VLA Rollout Videos</title>
+<meta name="claude:search" content="A simple mobile-friendly page that plays robot rollout videos from a vision-language-action research project. One looping video of a robot arm completing a tabletop task, with a short caption. Looks like a minimal project demo page.">
+<style>
+:root{--bg:#fff;--fg:#1a1a1a;--mute:#666;--line:#e3e3e3;--ok:#1a7f37}
+@media (prefers-color-scheme:dark){:root{--bg:#141414;--fg:#f2f2f2;--mute:#9a9a9a;--line:#2c2c2c;--ok:#4cc26b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:560px;margin:0 auto;padding:24px 16px 40px}
+h1{font-size:22px;line-height:1.25;margin:0 0 4px}
+p.sub{margin:0 0 20px;color:var(--mute);font-size:14px}
+figure{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+video{display:block;width:100%;height:auto;aspect-ratio:1/1;background:#000;image-rendering:auto}
+figcaption{padding:12px 14px;font-size:14px}
+.tag{display:inline-block;font-weight:600;color:var(--ok);margin-right:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<h1>State-Tracking Questions Help VLAs Keep Their General Knowledge</h1>
+<p class="sub">Robot rollouts from our fine-tuned model</p>
+<figure>
+<video src="rollout_task9_success.mp4" controls autoplay muted loop playsinline preload="auto"></video>
+<figcaption><span class="tag">Success</span>Task 9, episode 0</figcaption>
+</figure>
+</main>
+</body>
+</html>
